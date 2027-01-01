@@ -5,7 +5,7 @@ privileges and set environment variables in current R session or project
 to solve common issues with ‘Java’ environment management in ‘R’.
 Recommended to users of
 `Java`/[rJava](https://www.rforge.net/rJava/)-dependent `R` packages
-such as [r5r](https://github.com/ipeaGIT/r5r),
+such as [r5r](https://github.com/ipea/r5r),
 [opentripplanner](https://docs.ropensci.org/opentripplanner),
 [xlsx](https://github.com/colearendt/xlsx), `{openNLP}`, `{rWeka}`,
 [RJDBC](http://www.rforge.net/RJDBC/),

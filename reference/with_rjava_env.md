@@ -101,6 +101,6 @@ result <- with_rjava_env(
   args = list(x = 1)
 )
 print(result)
-#> [1] "21.0.12.1"
+#> [1] "21.0.13.1"
 # }
 ```
